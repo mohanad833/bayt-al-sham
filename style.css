@@ -6,3 +6,24 @@ h1,h2{color:var(--heading);margin:0}.ornament{display:flex;align-items:center;ju
 .menu-page{max-width:52rem;margin:auto;padding:0 .85rem 6.25rem}.menu-page>h1{text-align:center;font-size:2.1rem}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem;margin:0 0 .85rem}.tabs button{border:0;border-radius:.7rem;background:#ead8c4;color:var(--heading);padding:.7rem .3rem;font-weight:bold}.tabs button[aria-pressed=true]{background:var(--wine);color:white}.section-picker{display:flex;align-items:center;gap:.5rem;margin-bottom:.85rem;font-size:.9rem}.section-picker select{min-width:0;flex:1;background:var(--cream);border:1px solid var(--line);border-radius:.5rem;padding:.45rem;color:inherit}
 #menu{display:grid;gap:.65rem}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,45%);align-items:stretch;overflow:hidden;background:var(--cream);border:1px solid white;border-radius:1rem;box-shadow:0 3px 9px #57332622}article img{grid-column:2;grid-row:1;width:100%;height:100%;min-height:8rem;max-height:16rem;object-fit:cover}.item-info{grid-column:1;grid-row:1;padding:.7rem;display:grid;align-content:center;gap:.5rem}article h2{font-size:clamp(.95rem,3.3vw,1.25rem)}.item-option{display:flex;gap:.35rem;align-items:center;justify-content:space-between;font-size:.85rem}.add,.quantity button,.cart-heading button{border:0;background:var(--wine);color:white;border-radius:.5rem;min-width:2rem;min-height:2rem;font-size:1.15rem}.cart-bar{position:fixed;bottom:0;left:0;right:0;background:#f3e8dcee;padding:.6rem .85rem max(.6rem,env(safe-area-inset-bottom))}.cart-bar button{display:block;width:min(100%,50rem);margin:auto}.cart-bar span{margin-inline-start:.55rem}
 dialog{width:min(92%,32rem);max-height:85vh;border:1px solid var(--line);border-radius:1rem;background:var(--cream);color:inherit;padding:1rem}dialog::backdrop{background:#36131a70}.cart-heading,.cart-row,.quantity{display:flex;align-items:center;justify-content:space-between;gap:.5rem}.cart-row{padding:.7rem 0;border-bottom:1px solid var(--line)}.cart-row p{margin:.25rem 0 0;font-size:.85rem}.cart-row .remove{border:0;background:none;color:var(--wine);text-decoration:underline;padding:.4rem}.quantity{flex-wrap:wrap}#cart-total{font-weight:bold}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Damascene courtyard artwork from the reference design. */
+.home .hero {
+  min-height: clamp(35rem, 145vw, 48rem);
+  position: relative;
+  background: #e9d1b6 url('photos/damascene-courtyard.webp') center 65% / cover no-repeat;
+  display: grid;
+  align-items: start;
+}
+.home .hero-copy {
+  margin-inline: auto;
+  padding-top: clamp(5.5rem, 25vw, 11rem);
+  padding-bottom: 3rem;
+  width: min(100%, 58rem);
+  background: radial-gradient(ellipse at center, #fff4e3d9 8%, #fff4e399 42%, transparent 76%);
+}
+@media (max-width: 550px) {
+  .home { padding-inline: 0; }
+  .home .hero { border-radius: 0; border-inline: 0; }
+  article img { margin: .25rem; width: calc(100% - .5rem); height: calc(100% - .5rem); border-radius: .7rem; }
+}
