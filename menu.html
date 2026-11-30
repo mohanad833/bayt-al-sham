@@ -3,8 +3,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المنيو | بيت الشام</title>
-<link rel="stylesheet" href="style.css">
-<header><a class="brand" href="./">بيت الشام</a><nav><a href="./">الرئيسية</a></nav></header>
-<main><h1>المنيو</h1><label for="category">القسم</label><select id="category"></select><div id="menu"></div></main>
-<script src="catalog.js"></script><script src="menu.js"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<header class="masthead"><a class="brand" href="./">بيت الشام<small>مطعم سوري أصيل</small></a><a class="nav-link" href="./">الرئيسية</a></header>
+<main class="menu-page"><h1>المنيو</h1><span class="ornament" aria-hidden="true">❖</span>
+<nav class="tabs" aria-label="أقسام المنيو">
+<button type="button" data-group="shawarma" aria-pressed="true">شاورما</button>
+<button type="button" data-group="grills" aria-pressed="false">مشاوي</button>
+<button type="button" data-group="المقبلات" aria-pressed="false">مقبلات</button>
+</nav>
+<label class="section-picker">كل الأقسام <select id="category"></select></label>
+<div id="menu"></div>
+</main>
+<div class="cart-bar"><button class="button" id="open-cart" type="button">السلة <span id="cart-summary"></span></button></div>
+<dialog id="cart" aria-labelledby="cart-title"><header class="cart-heading"><h2 id="cart-title">السلة</h2><button id="close-cart" type="button" aria-label="إغلاق السلة">×</button></header><div id="cart-items"></div><p id="cart-total"></p></dialog>
+<p id="cart-status" class="sr-only" aria-live="polite"></p>
+<script src="catalog.js"></script><script src="menu.js?v=2"></script>
 </html>
